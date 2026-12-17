@@ -25,13 +25,12 @@ SKIP_STATUSES = {"do not contact", "hired", "not now"}
 
 TEMPLATES = {
     "recent": (
-        "Hi {first_name}, I hope {project} is going well. I'd love to hear how it "
-        "turned out. I'm available for new work right now, so if anything is on your "
-        "list, let me know."
+        "Hey {first_name}, how's {project} treating you? Hope the launch went smoothly. "
+        "If anything new is coming up, I've got a bit of room this month."
     ),
     "older": (
-        "Hey {first_name}, I was thinking about {project} recently. How has it held "
-        "up? If you're planning something new, I'd be glad to help."
+        "{first_name}, I was going through my old work and {project} is one I still "
+        "think about. How's it holding up? Happy to help if something new is coming."
     ),
 }
 

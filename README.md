@@ -71,11 +71,11 @@ The script gives you a starting draft. The best messages come from reading each 
 
 Example, for a fictional client called "Jordan" who hired you for a landing page redesign in the summer:
 
-> Hey Jordan, I was thinking about the landing page we did over the summer. Did the new hero section hold up with your launch? If you're planning the next page, I'd love to take a look.
+> Hey Jordan! Random thought, how's the summer landing page holding up? Did the new hero section work out for the launch? If you're planning the next page, I've got a bit of room this month.
 
 Why this works:
-- It names one specific project.
-- It asks a question they can easily answer.
+- It sounds like a real person, not a template.
+- It names one specific project and asks an easy question.
 - It states your availability once, without pressure.
 - It doesn't mention price, discounts, or reviews.
 
