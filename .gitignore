@@ -1,0 +1,6 @@
+# Your real contacts and generated drafts stay on your machine
+contacts.csv
+*.private.csv
+drafts.txt
+__pycache__/
+.env
