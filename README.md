@@ -54,6 +54,33 @@ It was built from a real outreach run, then cleaned up so it contains no client 
 
 No Python packages are needed. Python 3.8 or newer is enough.
 
+## How a personalized message is built
+
+The script gives you a starting draft. The best messages come from reading each client's history first. Here is the process, using a made-up client:
+
+**Step 1: Read the conversation.** Open your Fiverr inbox with the client and read the whole thread, not just the last message. Note:
+- What they asked for and what you delivered
+- Any open question, unfinished item, or detail they mentioned (a launch date, a new feature, a problem)
+- How the project ended
+
+**Step 2: Check the custom offer (if there was one).** Custom offers show the scope of the work. Use it to understand what they cared about. Do not mention prices or totals in your message.
+
+**Step 3: Read the review (optional).** Reviews are public, so it's fine to read them. Use them to understand how the client felt about the project, not to quote them. Don't write "you said I was great at X." Instead, reference the result they got.
+
+**Step 4: Write one specific message.** Pick one real detail and ask one simple question about it.
+
+Example, for a fictional client called "Jordan" who hired you for a landing page redesign in the summer:
+
+> Hey Jordan, I was thinking about the landing page we did over the summer. Did the new hero section hold up with your launch? If you're planning the next page, I'd love to take a look.
+
+Why this works:
+- It names one specific project.
+- It asks a question they can easily answer.
+- It states your availability once, without pressure.
+- It doesn't mention price, discounts, or reviews.
+
+**Step 5: Adjust the template.** Replace the generic draft from `draft_messages.py` with your personalized version before sending. Keep it to two or three sentences.
+
 ## Ground rules
 
 - **Review every message.** The script only drafts. You decide what goes out.
